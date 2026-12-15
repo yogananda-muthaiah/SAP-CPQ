@@ -45,6 +45,8 @@
 * https://text-to-cad.zoo.dev/
 * https://evals-for-ai-cads.vercel.app/
 * https://www.cosmon.com/
+* https://springcraft-ai.github.io/springrep
+* https://amni-scient.com/amni-cad
 * https://www.texocad.ai/
 * https://forgecad.io
 * https://magik.net/freecad/
@@ -97,6 +99,8 @@
 * https://raumplaner.io/en
 * https://www.llm3d.space/
 * https://www.knowimg.com/
+* https://imageto3dmodels.com
+* https://qframe3d.com/en
 
 
 ### 2D to 3D
