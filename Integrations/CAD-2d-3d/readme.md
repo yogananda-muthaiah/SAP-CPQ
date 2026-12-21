@@ -43,6 +43,8 @@
 * https://www.cadwithai.com/?
 * https://cadground.ai
 * https://brep.io/
+* https://app.geop-cad.dev
+* https://aircad.com
 * https://acadlisp.de/
 * https://text-to-cad.zoo.dev/
 * https://evals-for-ai-cads.vercel.app/
