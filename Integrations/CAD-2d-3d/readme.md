@@ -30,6 +30,7 @@
 * https://github.com/CadQuery/cadquery
 * https://www.fornjot.app/
 * https://splice-cad.com/#/
+* https://kinecticad.ai
 * https://replicad.xyz/docs/examples/simple-vase
 * https://www.drawnav.com/demo
 * https://www.adamcad.com/
