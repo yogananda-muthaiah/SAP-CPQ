@@ -40,6 +40,7 @@
 * https://renderdraw.com/products/renderdraw-cad-tools
 * https://camfer.dev/
 * https://www.cadwithai.com/?
+* https://cadground.ai
 * https://brep.io/
 * https://acadlisp.de/
 * https://text-to-cad.zoo.dev/
