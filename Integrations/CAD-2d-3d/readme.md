@@ -51,7 +51,7 @@
 * https://www.cosmon.com/
 * https://springcraft-ai.github.io/springrep
 * https://amni-scient.com/amni-cad
-* https://www.texocad.ai/
+* https://www.textocad.com
 * https://forgecad.io
 * https://magik.net/freecad/
 * https://step.parts
